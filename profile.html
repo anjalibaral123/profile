@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anjali Baral - Personal Profile</title>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="left">
+
+            <header>
+                <h1>Anjali Baral</h1>
+                <p>Computer Engineering student who loves building things for the web.</p>
+
+                <nav>
+                    <a href="#">About</a> |
+                    <a href="#">Education</a> |
+                    <a href="#">Contact</a>
+                </nav>
+            </header>
+
+            <!-- About section -->
+            <section id="about">
+
+                <h2>About Me</h2>
+
+                <img src="profile.jpeg" alt="Anjali Baral" width="180">
+
+                <p>
+                    I am a computer engineering student studing at ACEM.
+                    I enjoy solving problems with code and learning
+                    web development this semester. In my free time,
+                    I like music,movies and Dramas.
+                    I also like to watch podcast and interviews
+                    related to sequential development of AI in modern era.
+                    
+                </p>
+
+                <p>
+                    Visit <a href="https://www.w3schools.com/">W3Schools</a>,
+                    my favourite place to learn HTML and CSS.
+                </p>
+
+            </section>
+
+            <!-- Education section-->
+            <section id="education">
+
+                <h2>Education</h2>
+
+                <table border="5">
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+
+                    <tr>
+                        <td>Bachelor (running)</td>
+                        <td>Advance College of Engineering</td>
+                        <td>2024 - present</td>
+                    </tr>
+
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Hetauda School of Management Social and Science</td>
+                        <td>2022 - 2024</td>
+                    </tr>
+
+                    <tr>
+                        <td>SEE</td>
+                        <td>Siddhartha Shishu Sadan Secondary School</td>
+                        <td>2022</td>
+                    </tr>
+
+                </table>
+
+            </section>
+
+        </section>
+
+        <section class="right">
+
+            <!-- Interests and Goals section -->
+            <section id="interests">
+
+                <h2>Interests and Goals</h2>
+
+                <h3>My hobbies</h3>
+
+                <ul>
+                    <li>Cooking</li>
+                    <li>Listening to music</li>
+                    <li>Reading tech blogs and podcast</li>
+                    <li>watching Series</li>
+                </ul>
+
+                <h3>My goals this semester</h3>
+
+                <ol>
+                    <li>Build my own portfolio website</li>
+                    <li>Learn JavaScript properly</li>
+                    <li>Finish the web project on time</li>
+                </ol>
+
+            </section>
+
+            <!-- Contact section -->
+            <section id="contact">
+
+                <h2>Contact Me</h2>
+
+                <form method="post">
+
+                    <label for="name">Full name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <br><br>
+
+                    <label for="phone">Phone (10 digits):</label>
+                    <input type="tel" id="phone" name="phone"
+                    maxlength="10" pattern="[0-9]{10}">
+
+                    <br><br>
+
+                    <fieldset>
+                        <legend>Gender</legend>
+
+                        <input type="radio" id="male" name="gender" value="Male">
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female" name="gender" value="Female">
+                        <label for="female">Female</label>
+
+                        <input type="radio" id="other" name="gender" value="Other">
+                        <label for="other">Other</label>
+
+                    </fieldset>
+
+                    <br>
+
+                    <label for="program">Program:</label>
+
+                    <select id="program" name="program">
+                        <option value="">-- Select --</option>
+                        <option value="Computer Engineering">Computer Engineering</option>
+                        <option value="Civil Engineering">Civil Engineering</option>
+                        <option value="Electrical Engineering">Electrical Engineering</option>
+                    </select>
+
+                    <br><br>
+
+                    <fieldset>
+                        <legend>Interests</legend>
+
+                        <input type="checkbox" id="web" name="interest" value="Web development">
+                        <label for="web">Web development</label>
+
+                        <input type="checkbox" id="ai" name="interest" value="AI">
+                        <label for="ai">AI</label>
+
+                        <input type="checkbox" id="networks" name="interest" value="Networks">
+                        <label for="networks">Networks</label>
+
+                    </fieldset>
+
+                    <br>
+
+                    <label for="message">Message:</label>
+                    <br>
+
+                    <textarea id="message" name="message" rows="4"></textarea>
+
+                    <br><br>
+
+                    <button type="submit">Send</button>
+
+                </form>
+
+            </section>
+
+            <footer>
+                <p>&copy; 2026 Anjali Baral |
+                    <a href="#">Back to top</a>
+                </p>
+            </footer>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
